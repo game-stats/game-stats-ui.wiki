@@ -1,4 +1,4 @@
-Bring up a development envrionment:
+Bring up a development environment:
 
 First, run `npm install`:
 
