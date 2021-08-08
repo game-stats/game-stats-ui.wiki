@@ -16,3 +16,18 @@ To find Docker container information run:
 
 To run a command within a specific container run:
 `docker exec -it <container-id> <command>`
+
+
+***
+
+Bring up a stable version of the UI:
+
+```
+services:
+  angular-ui:
+    image: ghcr.io/game-stats/game-stats-ui:main
+    ports:
+      - 8080:80
+
+version: '3'
+```
