@@ -10,3 +10,9 @@ Then use `docker-compose` to bring up `ng serve`:
 * `docker-compose up -d`
 
 Give it a few minutes and visit [https://localhost:8080](https://localhost:8080).
+
+To run a command within the created Docker container run:
+`docker ps`
+
+to list out all current docker containers and then:
+`docker exec -it <container-id> <command>`
