@@ -27,7 +27,12 @@ services:
   angular-ui:
     image: ghcr.io/game-stats/game-stats-ui:main
     ports:
-      - 8080:80
+      - 80:80
+
+  flask-app:
+    image: ghcr.io/game-stats/game-stats-engine:main
+    ports:
+      - 8080:8080
 
 version: '3'
 ```
