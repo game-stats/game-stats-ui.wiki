@@ -9,7 +9,7 @@ Then use `docker-compose` to bring up `ng serve`:
 
 * `docker-compose up -d`
 
-Give it a few minutes and visit [http://localhost:8080](https://localhost:8080).
+Give it a few minutes and visit [https://localhost:8080](https://localhost:8080).
 
 To find Docker container information run:
 `docker ps`
